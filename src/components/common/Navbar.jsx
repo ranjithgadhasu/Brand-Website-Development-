@@ -76,7 +76,7 @@ const Navbar = () => {
             </button>
             <button className="relative p-2 text-gray-600 dark:text-gray-300 hover:text-[#ff5722] cursor-pointer transition-colors">
               <FiHeart size={22} />
-              <span className="absolute top-1 right-1 bg-brand-light text-black dark:text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
+              <span className="absolute top-[-05px] right-1 bg-brand-light text-black dark:text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">2</span>
             </button>
             
             <button 
@@ -85,7 +85,7 @@ const Navbar = () => {
             >
               <FiShoppingCart size={22} />
               {totalCartCount > 0 && (
-                <span className="absolute top-1 right-1 bg-brand-light text-black dark:text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
+                <span className="absolute top-[-05px] right-1 bg-brand-light text-black dark:text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center font-bold">
                   {totalCartCount}
                 </span>
               )}
